@@ -48,6 +48,25 @@ The dataset file is located at:
 
 `data/Bank_Personal_Loan_Modelling.csv`
 
+### Dataset License
+
+The Bank Personal Loan dataset is provided by Ahmad Rafiee
+through Kaggle and is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.
+
+Source:
+https://www.kaggle.com/datasets/ahmadrafiee/bank-personal-loan/data
+
+License:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The original dataset is redistributed without modification.
+Data cleaning, transformation and oversampling are performed
+programmatically during the modelling pipeline.
+
+Any adapted versions of the dataset remain subject to
+the CC BY-SA 4.0 license.
+
 ## 3. Project Structure
 
 ```text
@@ -388,3 +407,16 @@ competitive classification performance.
 The standalone demonstration integrates all previous
 project stages into a reproducible and automated
 modelling pipeline.
+
+## 12. License
+
+The original source code and documentation of this project
+are licensed under the MIT License. See the LICENSE file
+for details.
+
+The Bank Personal Loan dataset is separately licensed
+under the Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0) license.
+
+The MIT License does not apply to the dataset or other
+third-party materials.
